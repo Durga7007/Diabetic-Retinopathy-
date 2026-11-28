@@ -6,6 +6,7 @@
 
 Login -> dashboard -> patient registration -> fundus upload -> image quality gate -> preprocessing -> five-class AI analysis -> Grad-CAM explanation -> referral guidance -> printable report -> specialist review -> patient history.
 
+<<<<<<< HEAD
 ## Structure
 
 - `frontend/` React + Vite + Tailwind CSS workspace
@@ -14,6 +15,8 @@ Login -> dashboard -> patient registration -> fundus upload -> image quality gat
 - `app/` original Streamlit prototype retained for reference
 - `src/` original preprocessing, Grad-CAM and training reference code
 
+=======
+>>>>>>> 4ae34dd4af8542db30ffb808591d48dafbda5a28
 ## Run locally
 
 Backend (PowerShell):
@@ -36,6 +39,7 @@ npm run dev
 
 Open `http://localhost:5173`. API documentation is available at `http://localhost:8000/docs`.
 
+<<<<<<< HEAD
 ## Demo mode
 
 The default backend configuration uses `DEMO_MODE=true`. The UI displays **DEMO MODE – AI model not connected** and the API uses clearly labelled sample output so the workflow can be explored without pretending to provide clinical predictions. To use real inference, place experimentally trained model files under `backend/models/`, implement the model loading path in the inference service, and set `DEMO_MODE=false`. Do not claim accuracy unless measured on a documented validation set.
@@ -50,10 +54,13 @@ python backend/training/train.py --model EfficientNet-B0 --epochs 15
 
 The script writes the best model and measured validation metrics to `backend/models/`. Supported architectures are ResNet50, DenseNet121, EfficientNet-B0 and the lightweight MobileNetV3Small implementation used for the SqueezeNet option. MESSIDOR remains an external validation dataset and is not bundled.
 
+=======
+>>>>>>> 4ae34dd4af8542db30ffb808591d48dafbda5a28
 ## Safety and security notes
 
 The API validates patient fields, restricts uploads to JPEG/PNG, enforces a 10 MB limit, blocks classification after a failed quality gate, and configures CORS through environment variables. Use PostgreSQL and authenticated deployment controls before any production use. Patient data in this development build is not suitable for deployment without a full privacy/security review.
 
+<<<<<<< HEAD
 This implementation follows the capstone PPT:
 - Fundus image acquisition
 - Retinal cropping + CLAHE + Gaussian filtering
@@ -67,6 +74,8 @@ This implementation follows the capstone PPT:
 ## Important
 This is a research/prototype screening system, not a medical diagnostic device. The referral output is decision support and must be reviewed by a qualified eye-care professional.
 
+=======
+>>>>>>> 4ae34dd4af8542db30ffb808591d48dafbda5a28
 ## 1. Dataset
 Use the APTOS 2019 dataset for training. Put images under:
 data/train/images/
